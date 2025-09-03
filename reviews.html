@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews - Spice Haven</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/reviews.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header class="reviews-header">
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Spice Haven</a>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="reviews.html" class="active">Reviews</a></li>
+          <li><a href="order.html" class="btn-primary">Order Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="page-title">
+      <div class="container">
+        <h1>Customer Reviews</h1>
+        <p>What our guests are saying about us</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="reviews-overview">
+      <div class="container">
+        <div class="reviews-stats">
+          <div class="overall-rating">
+            <h2>4.8</h2>
+            <div class="stars">
+              <span class="star">★</span>
+              <span class="star">★</span>
+              <span class="star">★</span>
+              <span class="star">★</span>
+              <span class="star half">★</span>
+            </div>
+            <p>Based on 2,458 reviews</p>
+          </div>
+          <div class="rating-bars">
+            <div class="rating-bar">
+              <span class="rating-label">5 stars</span>
+              <div class="bar-container">
+                <div class="bar" style="width: 85%;"></div>
+              </div>
+              <span class="rating-percent">85%</span>
+            </div>
+            <div class="rating-bar">
+              <span class="rating-label">4 stars</span>
+              <div class="bar-container">
+                <div class="bar" style="width: 10%;"></div>
+              </div>
+              <span class="rating-percent">10%</span>
+            </div>
+            <div class="rating-bar">
+              <span class="rating-label">3 stars</span>
+              <div class="bar-container">
+                <div class="bar" style="width: 3%;"></div>
+              </div>
+              <span class="rating-percent">3%</span>
+            </div>
+            <div class="rating-bar">
+              <span class="rating-label">2 stars</span>
+              <div class="bar-container">
+                <div class="bar" style="width: 1%;"></div>
+              </div>
+              <span class="rating-percent">1%</span>
+            </div>
+            <div class="rating-bar">
+              <span class="rating-label">1 star</span>
+              <div class="bar-container">
+                <div class="bar" style="width: 1%;"></div>
+              </div>
+              <span class="rating-percent">1%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-section">
+      <div class="container">
+        <div class="filter-controls">
+          <div class="filter-group">
+            <label for="sort-select">Sort by:</label>
+            <select id="sort-select" class="filter-select">
+              <option value="newest">Newest First</option>
+              <option value="highest">Highest Rated</option>
+              <option value="lowest">Lowest Rated</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-select">Filter by:</label>
+            <select id="filter-select" class="filter-select">
+              <option value="all">All Reviews</option>
+              <option value="5">5 Star Only</option>
+              <option value="4">4 Star Only</option>
+              <option value="3">3 Star Only</option>
+              <option value="2">2 Star Only</option>
+              <option value="1">1 Star Only</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-list">
+      <div class="container">
+        <div class="reviews-container" id="reviews-container">
+          <!-- Reviews will be dynamically populated here -->
+        </div>
+
+        <div class="pagination">
+          <button id="prev-page" class="page-btn" disabled>&laquo; Previous</button>
+          <div class="page-numbers">
+            <button class="page-number active">1</button>
+            <button class="page-number">2</button>
+            <button class="page-number">3</button>
+            <span class="ellipsis">...</span>
+            <button class="page-number">10</button>
+          </div>
+          <button id="next-page" class="page-btn">Next &raquo;</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="write-review">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Share Your Experience</h2>
+          <p>Tell us about your dining experience at Spice Haven</p>
+        </div>
+        
+        <div class="review-form-container">
+          <form id="review-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label>Your Rating</label>
+              <div class="rating-select">
+                <input type="radio" id="star5" name="rating" value="5" checked><label for="star5">★</label>
+                <input type="radio" id="star4" name="rating" value="4"><label for="star4">★</label>
+                <input type="radio" id="star3" name="rating" value="3"><label for="star3">★</label>
+                <input type="radio" id="star2" name="rating" value="2"><label for="star2">★</label>
+                <input type="radio" id="star1" name="rating" value="1"><label for="star1">★</label>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="title">Review Title</label>
+              <input type="text" id="title" name="title" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="comment">Your Review</label>
+              <textarea id="comment" name="comment" rows="5" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-primary">Submit Review</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h2>Spice Haven</h2>
+          <p>Authentic Indian Cuisine</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+              <li><a href="order.html">Order Online</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul>
+              <li>123 Spice Street, Flavour City</li>
+              <li>Phone: +91 98765 43210</li>
+              <li>Email: info@spicehaven.com</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Opening Hours</h3>
+            <ul>
+              <li>Mon - Fri: 11am - 10pm</li>
+              <li>Sat - Sun: 10am - 11pm</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Spice Haven. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-popup">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="close-cart">&times;</button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be dynamically added here -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <p>Total: <span>₹0</span></p>
+      </div>
+      <a href="order.html" class="btn-primary checkout-btn">Proceed to Checkout</a>
+    </div>
+  </div>
+  <div class="cart-overlay"></div>
+
+  <script src="js/script.js"></script>
+  <script src="js/reviews.js"></script>
+</body>
+</html>

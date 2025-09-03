@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spice Haven - Authentic Indian Cuisine</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">Spice Haven</a>
+        <div class="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="order.html" class="btn-primary">Order Now</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Experience the <span>Authentic</span> Taste of India</h1>
+          <p>Handcrafted dishes made with traditional recipes and the finest ingredients</p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn-primary">Explore Menu</a>
+            <a href="order.html" class="btn-secondary">Order Online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Our Menu</h2>
+          <p>Discover the rich flavors of Indian cuisine</p>
+        </div>
+
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-category="starters">Starters</button>
+          <button class="tab-btn" data-category="main-course">Main Course</button>
+          <button class="tab-btn" data-category="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-items active" id="starters">
+          <div class="menu-item" data-id="s1">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/5410410/pexels-photo-5410410.jpeg" alt="Vegetable Samosas">
+              <div class="add-to-cart">
+                <button data-id="s1" data-name="Vegetable Samosas" data-price="180">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Vegetable Samosas</h3>
+              <p class="description">Crispy pastry filled with spiced potatoes, peas, and aromatic spices.</p>
+              <p class="price">₹180</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="s2">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg" alt="Paneer Tikka">
+              <div class="add-to-cart">
+                <button data-id="s2" data-name="Paneer Tikka" data-price="250">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Paneer Tikka</h3>
+              <p class="description">Grilled cottage cheese cubes marinated in yogurt and spices.</p>
+              <p class="price">₹250</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="s3">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/9797029/pexels-photo-9797029.jpeg" alt="Onion Bhaji">
+              <div class="add-to-cart">
+                <button data-id="s3" data-name="Onion Bhaji" data-price="150">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Onion Bhaji</h3>
+              <p class="description">Crispy fritters made with sliced onions, gram flour, and Indian spices.</p>
+              <p class="price">₹150</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="s4">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/2689419/pexels-photo-2689419.jpeg" alt="Aloo Tikki">
+              <div class="add-to-cart">
+                <button data-id="s4" data-name="Aloo Tikki" data-price="120">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Aloo Tikki</h3>
+              <p class="description">Spiced potato patties served with tamarind and mint chutneys.</p>
+              <p class="price">₹120</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-items" id="main-course">
+          <div class="menu-item" data-id="m1">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/2679501/pexels-photo-2679501.jpeg" alt="Butter Chicken">
+              <div class="add-to-cart">
+                <button data-id="m1" data-name="Butter Chicken" data-price="350">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Butter Chicken</h3>
+              <p class="description">Tender chicken cooked in a creamy tomato sauce with butter and spices.</p>
+              <p class="price">₹350</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="m2">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/7625056/pexels-photo-7625056.jpeg" alt="Paneer Butter Masala">
+              <div class="add-to-cart">
+                <button data-id="m2" data-name="Paneer Butter Masala" data-price="320">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Paneer Butter Masala</h3>
+              <p class="description">Cottage cheese cubes in a rich, creamy tomato gravy.</p>
+              <p class="price">₹320</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="m3">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/2474658/pexels-photo-2474658.jpeg" alt="Chicken Biryani">
+              <div class="add-to-cart">
+                <button data-id="m3" data-name="Chicken Biryani" data-price="280">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Chicken Biryani</h3>
+              <p class="description">Fragrant basmati rice cooked with tender chicken, herbs, and aromatic spices.</p>
+              <p class="price">₹280</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="m4">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/8629057/pexels-photo-8629057.jpeg" alt="Dal Makhani">
+              <div class="add-to-cart">
+                <button data-id="m4" data-name="Dal Makhani" data-price="240">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Dal Makhani</h3>
+              <p class="description">Black lentils and kidney beans slow-cooked with cream and spices.</p>
+              <p class="price">₹240</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-items" id="desserts">
+          <div class="menu-item" data-id="d1">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/11819934/pexels-photo-11819934.jpeg" alt="Gulab Jamun">
+              <div class="add-to-cart">
+                <button data-id="d1" data-name="Gulab Jamun" data-price="120">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Gulab Jamun</h3>
+              <p class="description">Soft milk dumplings soaked in rose-flavored sugar syrup.</p>
+              <p class="price">₹120</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="d2">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/14467635/pexels-photo-14467635.jpeg" alt="Rasmalai">
+              <div class="add-to-cart">
+                <button data-id="d2" data-name="Rasmalai" data-price="150">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Rasmalai</h3>
+              <p class="description">Soft cottage cheese patties immersed in creamy, cardamom-flavored milk.</p>
+              <p class="price">₹150</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="d3">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/13085835/pexels-photo-13085835.jpeg" alt="Kheer">
+              <div class="add-to-cart">
+                <button data-id="d3" data-name="Kheer" data-price="130">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Kheer</h3>
+              <p class="description">Creamy rice pudding flavored with cardamom, saffron, and garnished with nuts.</p>
+              <p class="price">₹130</p>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="d4">
+            <div class="menu-item-image">
+              <img src="https://images.pexels.com/photos/15923422/pexels-photo-15923422/free-photo-of-traditional-indian-sweet-jalebi.jpeg" alt="Jalebi">
+              <div class="add-to-cart">
+                <button data-id="d4" data-name="Jalebi" data-price="100">Add to Order</button>
+              </div>
+            </div>
+            <div class="menu-item-info">
+              <h3>Jalebi</h3>
+              <p class="description">Crispy, pretzel-like sweets soaked in sugar syrup with hints of saffron and cardamom.</p>
+              <p class="price">₹100</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Featured Dishes</h2>
+          <p>Discover our chef's specially curated selections</p>
+        </div>
+        
+        <div class="featured-items">
+          <div class="featured-item">
+            <div class="featured-image">
+              <img src="https://images.pexels.com/photos/2474661/pexels-photo-2474661.jpeg" alt="Paneer Tikka Special">
+            </div>
+            <div class="featured-content">
+              <h3>Paneer Tikka Special</h3>
+              <div class="rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star half">★</span>
+                <span class="rating-number">4.5</span>
+              </div>
+              <p>Our signature starter featuring premium cottage cheese marinated for 24 hours.</p>
+              <a href="order.html" class="btn-primary">Order Now</a>
+            </div>
+          </div>
+          
+          <div class="featured-item">
+            <div class="featured-content">
+              <h3>Royal Thali Experience</h3>
+              <div class="rating">
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="star">★</span>
+                <span class="rating-number">5.0</span>
+              </div>
+              <p>A grand platter with 12 delicacies showcasing the diverse flavors of Indian cuisine.</p>
+              <a href="order.html" class="btn-primary">Order Now</a>
+            </div>
+            <div class="featured-image">
+              <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg" alt="Royal Thali Experience">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <h2>Spice Haven</h2>
+          <p>Authentic Indian Cuisine</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="reviews.html">Reviews</a></li>
+              <li><a href="order.html">Order Online</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Us</h3>
+            <ul>
+              <li>123 Spice Street, Flavour City</li>
+              <li>Phone: +91 98765 43210</li>
+              <li>Email: info@spicehaven.com</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Opening Hours</h3>
+            <ul>
+              <li>Mon - Fri: 11am - 10pm</li>
+              <li>Sat - Sun: 10am - 11pm</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Spice Haven. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-popup">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button class="close-cart">&times;</button>
+    </div>
+    <div class="cart-items">
+      <!-- Cart items will be dynamically added here -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <p>Total: <span>₹0</span></p>
+      </div>
+      <a href="order.html" class="btn-primary checkout-btn">Proceed to Checkout</a>
+    </div>
+  </div>
+  <div class="cart-overlay"></div>
+
+  <script src="js/script.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
